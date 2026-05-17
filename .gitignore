@@ -1,0 +1,31 @@
+# Maven
+target/
+*.jar
+*.war
+*.ear
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# H2 Database (banco local, não sobe pro repositório)
+data/
+
+# Logs
+*.log
+logs/
+
+# Spring Boot DevTools
+.spring-boot-devtools.properties
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Eclipse (se alguém do grupo usar)
+.classpath
+.project
+.settings/
